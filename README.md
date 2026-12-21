@@ -78,7 +78,7 @@ maislimpo
 ## 🔧 Como Executar o Projeto
 1️⃣ Clone o repositório:
 ```bash
-git clone https://github.com/GustavoMD07/maisLimpo
+git clone https://github.com/gmatachun/maisLimpo
 cd maislimpo
 ```
 
