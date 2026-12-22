@@ -3,7 +3,7 @@
 
 O **+Limpo** é uma **aplicação web full-stack** completa que ataca um problema do mundo real: a poluição nas praias de Santos (SP).
 O sistema funciona como uma ponte entre a comunidade e a ação ambiental
-, permitindo que voluntários e ONGs trabalhem juntos para manter a orla limpa.
+, permitindo que voluntários e ONGs trabalhem juntos para manter a orla limpa...
 
 
 ## 🚀 Funcionalidades
