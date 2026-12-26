@@ -1,0 +1,6 @@
+#
+#Sat Dec 26 09:33:45 GMT-03:00 2026
+methods\ that\ are\ declared\ in\ classes\ that\ reside\ in\ a\ package\ '..controller..'\ and\ are\ public\ should\ declarar\ um\ DTO\ como\ retorno\ (sem\ entidade\ JPA\ e\ sem\ '?')=cb3d4f66-8df4-411d-98d7-8b7f4f5f7af6
+no\ classes\ should\ access\ standard\ streams=39614358-5302-4895-b795-c25821bd3f3a
+no\ classes\ should\ throw\ generic\ exceptions=5123bd67-3fa6-44b5-a33c-c6012b353014
+no\ classes\ should\ use\ field\ injection,\ because\ field\ injection\ is\ considered\ harmful;\ use\ constructor\ injection\ or\ setter\ injection\ instead;\ see\ https\://stackoverflow.com/q/39890849\ for\ detailed\ explanations=1c97fcdb-bfe4-45c4-9c0e-bb0f4e34bae8

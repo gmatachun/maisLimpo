@@ -1,0 +1,3 @@
+Method <com.maislimpo.service.EmailService.enviarEmailRedefinicaoSenha(java.lang.String, java.lang.String)> calls constructor <java.lang.RuntimeException.<init>(java.lang.String)> in (EmailService.java:78)
+Method <com.maislimpo.service.UsuarioService.redefinirSenhaComToken(java.lang.String, java.lang.String)> calls constructor <java.lang.RuntimeException.<init>(java.lang.String)> in (UsuarioService.java:149)
+Method <com.maislimpo.service.UsuarioService.redefinirSenhaComToken(java.lang.String, java.lang.String)> calls constructor <java.lang.RuntimeException.<init>(java.lang.String)> in (UsuarioService.java:155)
