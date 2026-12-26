@@ -74,6 +74,7 @@ public ResponseEntity<?> login(@RequestBody UsuarioDTO usuario) {
     } catch (IllegalArgumentException e) {
         return ResponseEntity.status(HttpStatus.CONFLICT).body(e.getMessage());
     } catch (Exception e) {
+        e.printStackTrace();
         return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body("Erro interno no servidor ao tentar cadastrar.");
     }
 }

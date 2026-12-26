@@ -29,7 +29,6 @@ public class Denuncia {
     @GeneratedValue(strategy = GenerationType.IDENTITY) 
     private Long id;
 
-    @Lob    //lob por conta que o VARCHAR tem um tamanho máximo (255), e como vai ser um texto grande, talvez precise ultrapassar.
     @Column(name = "texto_denuncia", nullable = false, columnDefinition="TEXT")
     private String textoDenuncia;
 
