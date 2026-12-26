@@ -171,24 +171,6 @@
 			<build>
 				<plugins>
 					<plugin>
-						<groupId>org.owasp</groupId>
-						<artifactId>dependency-check-maven</artifactId>
-						<version>13.1.0</version>
-						<configuration>
-							<!-- 11 = nunca falha o build (a nota maxima e 10): so relatorio -->
-							<failBuildOnCVSS>11</failBuildOnCVSS>
-							<failOnError>false</failOnError>
-							<nvdApiKeyEnvironmentVariable>NVD_API_KEY</nvdApiKeyEnvironmentVariable>
-						</configuration>
-						<executions>
-							<execution>
-								<goals>
-									<goal>check</goal>
-								</goals>
-							</execution>
-						</executions>
-					</plugin>
-					<plugin>
 						<groupId>com.github.spotbugs</groupId>
 						<artifactId>spotbugs-maven-plugin</artifactId>
 						<version>4.10.5.0</version>
@@ -209,6 +191,25 @@
 								<phase>verify</phase>
 								<goals>
 									<goal>spotbugs</goal>
+								</goals>
+							</execution>
+						</executions>
+					</plugin>
+					<plugin>
+						<groupId>org.owasp</groupId>
+						<artifactId>dependency-check-maven</artifactId>
+						<version>13.1.0</version>
+						<configuration>
+							<!-- 11 = nunca falha o build (a nota maxima e 10): so relatorio -->
+							<failBuildOnCVSS>11</failBuildOnCVSS>
+							<!-- Sem a base de vulnerabilidades o resultado seria um falso "0": melhor falhar -->
+							<failOnError>true</failOnError>
+							<nvdApiKeyEnvironmentVariable>NVD_API_KEY</nvdApiKeyEnvironmentVariable>
+						</configuration>
+						<executions>
+							<execution>
+								<goals>
+									<goal>check</goal>
 								</goals>
 							</execution>
 						</executions>

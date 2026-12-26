@@ -130,7 +130,7 @@ O build exige cobertura mínima de **70% das linhas nos services**. O relatório
 
 Testes marcados com `@Disabled("BUG-n: ...")` registram falhas conhecidas. Depois de corrigir uma delas, remova a anotação para o teste passar a proteger a correção.
 
-O perfil `seguranca` só gera relatórios em `target/`, sem reprovar o build. A primeira execução é demorada, porque baixa a base pública de vulnerabilidades. Uma chave gratuita da NVD na variável de ambiente `NVD_API_KEY` acelera o download.
+O perfil `seguranca` gera relatórios em `target/`. Vulnerabilidades encontradas não reprovam o build, mas ele falha se a base pública de vulnerabilidades (NVD) não puder ser baixada, para não mostrar um falso "0". O primeiro download é demorado e pode falhar sem uma chave gratuita da NVD, informada na variável de ambiente `NVD_API_KEY`.
 
 ## 📂 Estrutura
 
