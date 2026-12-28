@@ -61,13 +61,6 @@ O `.env` está no `.gitignore`. Nunca o envie para o Git.
 
 **Por que a porta 5433?** Um PostgreSQL instalado no Windows costuma ocupar a 5432. Com as duas na mesma porta, a aplicação poderia falar com o banco errado. Dentro do container, a porta continua sendo a 5432.
 
-**Como criar a senha de app do Gmail**
-
-1. Ative a verificação em duas etapas na sua conta Google.
-2. Acesse <https://myaccount.google.com/apppasswords>.
-3. Crie uma senha com um nome qualquer, como `maislimpo`.
-4. Copie as 16 letras, sem os espaços, para `MAIL_PASSWORD`.
-
 ### 3. Suba o banco
 
 ```powershell
@@ -175,8 +168,6 @@ Comportamentos verificados pelos testes:
 - "Esqueci minha senha" dá a mesma mensagem para e-mails cadastrados e não cadastrados.
 - Tentativas de SQL injection no login e na denúncia foram tratadas como texto comum.
 
-⚠️ **O projeto ainda não está pronto para uso público.** Há falhas conhecidas de autorização e de proteção de dados, listadas abaixo.
-
 ## 📈 Melhorias futuras
 
 **Segurança**
@@ -212,7 +203,7 @@ Por transparência, estas são as formas como ferramentas de IA foram usadas:
   (testes automatizados unitários, de integração, de arquitetura e de
   segurança, varreduras de segurança e relatórios de achados), para a
   **documentação** (este README) e para ajustes de **configuração** de apoio
-  (`application.properties`, `.env.example` e pipeline de CI). Ele **não
+  (`application.properties` e pipeline de CI). Ele **não
   escreveu nem alterou o código-fonte da aplicação** (Java, HTML, CSS e
   JavaScript em `src/main`), o `Dockerfile` nem o `docker-compose.yml`.
 - **Assistentes e ferramentas de IA como apoio de estudo e orientação** na
