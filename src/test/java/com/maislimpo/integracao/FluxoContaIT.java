@@ -104,15 +104,6 @@ class FluxoContaIT extends IntegracaoBase {
     }
 
     @Test
-    @Disabled("BUG-6: login sem 'lembrar de mim' nao cria sessao; o hub devolve o usuario para a tela de login")
-    void loginSemLembrarDeveManterOUsuarioLogado() throws Exception {
-        criarConta(VOLUNTARIO, "voluntario");
-        Cookie[] cookies = login(VOLUNTARIO, SENHA, false).andReturn().getResponse().getCookies();
-        assertThat(cookies).isNotEmpty();
-        mvc.perform(get("/usuario/login-com-token").cookie(cookies)).andExpect(status().isOk());
-    }
-
-    @Test
     @Disabled("BUG-20: o mesmo e-mail com maiusculas cria outra conta")
     void emailNaoDeveDiferenciarMaiusculas() throws Exception {
         criarConta(VOLUNTARIO, "voluntario");

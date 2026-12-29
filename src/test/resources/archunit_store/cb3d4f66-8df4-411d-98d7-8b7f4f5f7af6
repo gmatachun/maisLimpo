@@ -1,4 +1,3 @@
 com.maislimpo.controller.UsuarioController.cadastrar(com.maislimpo.DTO.UsuarioDTO) devolve org.springframework.http.ResponseEntity<?>
 com.maislimpo.controller.UsuarioController.confirmarToken(java.lang.String) devolve org.springframework.http.ResponseEntity<?>
-com.maislimpo.controller.UsuarioController.login(com.maislimpo.DTO.UsuarioDTO) devolve org.springframework.http.ResponseEntity<?>
 com.maislimpo.controller.UsuarioController.loginComToken(java.lang.String) devolve org.springframework.http.ResponseEntity<?>

@@ -11,3 +11,5 @@ public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
 	Optional<Usuario> findByResetSenhaToken(String token);
 	Optional<Usuario> findByTokenConfirmacao(String tokenConfirmacao);
 }
+
+// comunicação com o banco de dados, métodos próprios criados nas classes

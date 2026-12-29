@@ -1,5 +1,4 @@
 Method <com.maislimpo.controller.UsuarioController.cadastrar(com.maislimpo.DTO.UsuarioDTO)> calls method <java.lang.Exception.printStackTrace()> in (UsuarioController.java:77)
-Method <com.maislimpo.controller.UsuarioController.login(com.maislimpo.DTO.UsuarioDTO)> gets field <java.lang.System.out> in (UsuarioController.java:51)
 Method <com.maislimpo.controller.UsuarioController.logout()> gets field <java.lang.System.out> in (UsuarioController.java:152)
 Method <com.maislimpo.controller.UsuarioController.solicitarRedefinicaoSenha(com.maislimpo.DTO.EsqueciSenhaDTO)> gets field <java.lang.System.err> in (UsuarioController.java:98)
 Method <com.maislimpo.service.DenunciaService.deletarDenuncia(java.lang.Long)> gets field <java.lang.System.out> in (DenunciaService.java:63)

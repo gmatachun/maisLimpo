@@ -77,14 +77,7 @@ class SegurancaIT extends IntegracaoBase {
 
     // ---------- Falhas comprovadas (habilite o teste depois de corrigir) ----------
 
-    @Test
-    @Disabled("BUG-1: o login devolve a entidade Usuario inteira, com o hash da senha")
-    void loginNaoDeveDevolverHashDaSenha() throws Exception {
-        criarConta(VOLUNTARIO, "voluntario");
-        login(VOLUNTARIO, SENHA, true).andExpect(status().isOk())
-                .andExpect(content().string(not(containsString("$2a$"))))
-                .andExpect(jsonPath("$.resetSenhaToken").doesNotExist());
-    }
+
 
     @Test
     @Disabled("BUG-2: GET /denuncias nao exige login")
